@@ -1,0 +1,16 @@
+# Игнорируем папки сборки Visual Studio и CMake
+out/
+.vs/
+build/
+CMakeFiles/
+CMakeCache.txt
+
+# Игнорируем локальные базы данных (чтобы не засорять репозиторий)
+*.csv
+
+# Игнорируем отчеты
+report.*
+
+# Игнорируем временные файлы Windows
+Thumbs.db
+Desktop.ini
